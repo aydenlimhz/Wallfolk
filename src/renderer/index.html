@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Wallfolk</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <canvas id="scene"></canvas>
+  <div id="labels" hidden></div>
+  <section id="list" hidden aria-label="Agents"></section>
+</main>
+<footer hidden>
+  <button id="summary" title="Show the list of agents" aria-expanded="false"></button>
+  <button id="close" title="Hide the mini window (turn it back on from the tray icon)" aria-label="Hide the mini window">×</button>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
