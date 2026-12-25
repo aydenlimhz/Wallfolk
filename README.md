@@ -18,6 +18,20 @@ If an agent needs an answer from you, it raises a hand.
 
 ## Install
 
+### Windows
+
+1. Download **Wallfolk-Setup-0.1.0.exe** from the [latest release](https://github.com/aydenlimhz/Wallfolk/releases/latest).
+2. Open it. It installs for your account only and starts by itself.
+
+> **Windows will probably warn you.** You may see "Windows protected your PC" with an unknown publisher. That is because the
+> installer is not signed: signing certificates cost money, and this is a free project. If you downloaded it from the page
+> above, choose **More info**, then **Run anyway**. Never do that for a copy from somewhere else. If you would rather not
+> trust an unsigned file at all, run Wallfolk from the source code instead, as below.
+
+To remove it, quit it from the tray icon, then uninstall it in Windows Settings like any other app.
+
+### From source (any system)
+
 You need [Node.js](https://nodejs.org) 22 or newer.
 
 ```sh
